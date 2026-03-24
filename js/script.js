@@ -282,3 +282,15 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 });
+
+// ========================
+// 11. VIDEO SPEED CONTROL
+// ========================
+document.addEventListener('DOMContentLoaded', () => {
+  const heroVideo = document.querySelector('.hero-video');
+  if (heroVideo) {
+    // Videoyu ağır çekimde (slow motion) oynatmak için hızı düşürüyoruz:
+    heroVideo.playbackRate = 0.8;
+  }
+});
+
